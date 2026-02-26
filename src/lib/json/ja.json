@@ -1,0 +1,14 @@
+{
+  "success.create": "追加しました",
+  "success.update": "保存しました",
+  "success.delete": "削除しました",
+  "success.enable": "有効にしました",
+  "success.disable": "無効にしました",
+  "failure.create": "追加に失敗しました",
+  "failure.update": "保存に失敗しました",
+  "failure.delete": "削除に失敗しました",
+  "progress.create": "追加中",
+  "progress.update": "保存中",
+  "progress.delete": "削除中",
+  "confirm.delete": "削除しますか？"
+}
